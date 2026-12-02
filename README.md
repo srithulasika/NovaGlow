@@ -34,13 +34,14 @@ An internet connection is required to load Bootstrap and the product data from D
 
 ## Screenshots
 
-Add screenshots of the page at these viewport widths:
+### Mobile — 360px
+![NovaGlow mobile view at 360px](screenshots/360px.png)
 
-| Viewport | Screenshot |
-|---|---|
-| 360px — Mobile | `screenshots/360px.png` |
-| 768px — Tablet | `screenshots/768px.png` |
-| 1200px — Desktop | `screenshots/1200px.png` |
+### Tablet — 768px
+![NovaGlow tablet view at 768px](screenshots/768px.png)
+
+### Desktop — 1200px
+![NovaGlow desktop view at 1200px](screenshots/1200px.png)
 
 ## API
 
