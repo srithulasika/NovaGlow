@@ -1,4 +1,9 @@
 const productList = document.querySelector("#product-list");
+
+const loading=document.querySelector("#loading");
+
+const errorMessage=document.querySelector("#error-message");
+
 async function fetchProducts() {
   try {
     const response = await fetch("https://dummyjson.com/products?limit=8");
@@ -10,8 +15,15 @@ async function fetchProducts() {
     const data = await response.json();
 
     displayProducts(data.products);
+
+    loading.classList.add("d-none");
+
+
   } catch (error) {
     console.error(error);
+
+    loading.classList.add("d-none");
+    errorMessage.classList.remove("d-none");
   }
 }
 
