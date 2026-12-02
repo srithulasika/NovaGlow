@@ -60,29 +60,20 @@
     </nav>
 
     <!-- Hero Section -->
-    <section
-      class="container mt-2 py-5 text-white bg-primary"
-      id="home"
-    >
+    <section class="container mt-2 py-5 text-white bg-primary" id="home">
       <div class="row">
         <div class="col-lg-8">
-          <h1 class="display-4">
-            Discover your everyday glow.
-          </h1>
+          <h1 class="display-4">Discover your everyday glow.</h1>
 
           <p class="lead">
-            Explore beauty essentials and fragrances that make
-            every day feel special.
+            Explore beauty essentials and fragrances that make every day feel
+            special.
           </p>
 
           <div class="d-flex flex-wrap gap-3">
-            <a class="btn btn-primary" href="#products">
-              Explore Products
-            </a>
+            <a class="btn btn-primary" href="#products"> Explore Products </a>
 
-            <a class="btn btn-outline-light" href="#contact">
-              Contact Us
-            </a>
+            <a class="btn btn-outline-light" href="#contact"> Contact Us </a>
           </div>
         </div>
       </div>
@@ -94,8 +85,8 @@
         <h2 class="text-center mb-3">Our Features</h2>
 
         <p class="text-center mb-5">
-          Discover beauty essentials and fragrances designed to
-          make your everyday routine simple and enjoyable.
+          Discover beauty essentials and fragrances designed to make your
+          everyday routine simple and enjoyable.
         </p>
 
         <div class="row g-4">
@@ -106,8 +97,8 @@
                 <h5 class="card-title">Beauty Essentials</h5>
 
                 <p class="card-text">
-                  Discover skincare and beauty essentials designed
-                  to make your daily routine simple and enjoyable.
+                  Discover skincare and beauty essentials designed to make your
+                  daily routine simple and enjoyable.
                 </p>
               </div>
             </div>
@@ -120,8 +111,8 @@
                 <h5 class="card-title">Fragrance Collection</h5>
 
                 <p class="card-text">
-                  Explore beautiful fragrances for every mood,
-                  moment, and occasion.
+                  Explore beautiful fragrances for every mood, moment, and
+                  occasion.
                 </p>
               </div>
             </div>
@@ -134,8 +125,8 @@
                 <h5 class="card-title">Everyday Care</h5>
 
                 <p class="card-text">
-                  Find products that help you feel refreshed,
-                  confident, and ready for the day.
+                  Find products that help you feel refreshed, confident, and
+                  ready for the day.
                 </p>
               </div>
             </div>
@@ -150,26 +141,19 @@
         <h2 class="text-center mb-3">Explore Our Collection</h2>
 
         <p class="text-center mb-5">
-          Discover beauty essentials and fragrances from our
-          live product catalog.
+          Discover beauty essentials and fragrances from our live product
+          catalog.
         </p>
 
         <!-- Loading Spinner -->
         <div id="loading" class="text-center my-4">
-          <div
-            class="spinner-border text-primary"
-            role="status"
-          >
+          <div class="spinner-border text-primary" role="status">
             <span class="visually-hidden">Loading...</span>
           </div>
         </div>
 
         <!-- Error Alert -->
-        <div
-          id="error-message"
-          class="alert alert-danger d-none"
-          role="alert"
-        >
+        <div id="error-message" class="alert alert-danger d-none" role="alert">
           Unable to load products. Please try again later.
         </div>
 
@@ -177,6 +161,131 @@
         <div id="product-list" class="row g-4"></div>
       </div>
     </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqOne"
+                aria-expanded="true"
+                aria-controls="faqOne"
+              >
+                How can I explore your products?
+              </button>
+            </h2>
+
+            <div
+              id="faqOne"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Browse our live product collection to discover beauty essentials
+                and fragrances.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqTwo"
+                aria-expanded="false"
+                aria-controls="faqTwo"
+              >
+                How do I contact NovaGlow?
+              </button>
+            </h2>
+
+            <div
+              id="faqTwo"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Use the contact form below to send us your question.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <form
+          class="p-4 border rounded-3 bg-light mx-auto"
+          style="max-width: 420px"
+        >
+          <div>
+            <h5>Get in Touch</h5>
+            <p>
+              Have a question about our products? We’d love to hear from you.
+            </p>
+          </div>
+
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-floating mb-3">
+            <textarea
+              class="form-control"
+              id="msg"
+              style="height: 90px"
+              placeholder="Message"
+              required
+            ></textarea>
+            <label for="msg">Message</label>
+          </div>
+
+          <button type="submit" class="btn btn-warning w-100">
+            Send a Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-3">
+      <div class="container text-center">
+        <p class="mb-1 fw-bold">NovaGlow</p>
+        <p class="mb-1">&copy; 2026 NovaGlow. All rights reserved.</p>
+        <a href="#home" class="text-warning text-decoration-none">
+          Back to Top
+        </a>
+      </div>
+    </footer>
 
     <!-- Bootstrap JavaScript -->
     <script
