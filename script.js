@@ -1,8 +1,34 @@
 const productList = document.querySelector("#product-list");
 
-const loading=document.querySelector("#loading");
+const loading = document.querySelector("#loading");
 
-const errorMessage=document.querySelector("#error-message");
+const errorMessage = document.querySelector("#error-message");
+
+const contactForm = document.querySelector("#contact-form");
+
+const nameInput = document.querySelector("#name");
+
+const emailInput = document.querySelector("#email");
+
+const messageInput = document.querySelector("#msg");
+
+const successMessage = document.querySelector("#success-message");
+
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  if (
+    nameInput.value.trim() === "" ||
+    emailInput.value.trim() === "" ||
+    messageInput.value.trim() === ""
+  ) {
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  successMessage.classList.remove("d-none");
+  contactForm.reset();
+});
 
 async function fetchProducts() {
   try {
@@ -17,8 +43,6 @@ async function fetchProducts() {
     displayProducts(data.products);
 
     loading.classList.add("d-none");
-
-
   } catch (error) {
     console.error(error);
 

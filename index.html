@@ -48,7 +48,15 @@
             </li>
 
             <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+
+            <li class="nav-item">
               <a class="nav-link" href="#products">Products</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#faq">FAQ</a>
             </li>
 
             <li class="nav-item">
@@ -80,6 +88,7 @@
     </section>
 
     <!-- Features Section -->
+
     <section id="features" class="py-5">
       <div class="container">
         <h2 class="text-center mb-3">Our Features</h2>
@@ -91,11 +100,10 @@
 
         <div class="row g-4">
           <!-- Feature 1 -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-lg-3">
             <div class="card h-100">
               <div class="card-body">
                 <h5 class="card-title">Beauty Essentials</h5>
-
                 <p class="card-text">
                   Discover skincare and beauty essentials designed to make your
                   daily routine simple and enjoyable.
@@ -105,11 +113,10 @@
           </div>
 
           <!-- Feature 2 -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-lg-3">
             <div class="card h-100">
               <div class="card-body">
                 <h5 class="card-title">Fragrance Collection</h5>
-
                 <p class="card-text">
                   Explore beautiful fragrances for every mood, moment, and
                   occasion.
@@ -119,14 +126,76 @@
           </div>
 
           <!-- Feature 3 -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-lg-3">
             <div class="card h-100">
               <div class="card-body">
                 <h5 class="card-title">Everyday Care</h5>
-
                 <p class="card-text">
                   Find products that help you feel refreshed, confident, and
                   ready for the day.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Personalized Picks</h5>
+                <p class="card-text">
+                  Find beauty and fragrance favorites that suit your style and
+                  make your routine feel uniquely yours.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-3">Glow Bundles</h2>
+
+        <p class="text-center mb-5">
+          Choose a bundle for your everyday beauty routine.
+        </p>
+
+        <div class="row g-4">
+          <!-- Bundle 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5 class="card-title">Glow Starter</h5>
+                <p class="display-6 fw-bold">$19</p>
+                <p class="card-text">A simple start to your daily routine.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bundle 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center border-warning">
+              <div class="card-body">
+                <h5 class="card-title">Daily Glow</h5>
+                <p class="display-6 fw-bold">$39</p>
+                <p class="card-text">
+                  Everyday essentials for a refreshed feel.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bundle 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 text-center">
+              <div class="card-body">
+                <h5 class="card-title">Complete Glow</h5>
+                <p class="display-6 fw-bold">$59</p>
+                <p class="card-text">
+                  A fuller collection of beauty and fragrance favorites.
                 </p>
               </div>
             </div>
@@ -163,7 +232,7 @@
     </section>
 
     <!-- FAQ Section -->
-    <section id="faq" class="py-5">
+    <section id="faq" class="py-5 bg-light">
       <div class="container">
         <h2 class="text-center mb-4">Frequently Asked Questions</h2>
 
@@ -178,7 +247,7 @@
                 aria-expanded="true"
                 aria-controls="faqOne"
               >
-                How can I explore your products?
+                How can I choose the right product?
               </button>
             </h2>
 
@@ -188,8 +257,8 @@
               data-bs-parent="#faqAccordion"
             >
               <div class="accordion-body">
-                Browse our live product collection to discover beauty essentials
-                and fragrances.
+                Read each product’s description and details to find one that
+                suits your needs.
               </div>
             </div>
           </div>
@@ -204,7 +273,7 @@
                 aria-expanded="false"
                 aria-controls="faqTwo"
               >
-                How do I contact NovaGlow?
+                How can I ask a question about a product?
               </button>
             </h2>
 
@@ -223,42 +292,54 @@
     </section>
 
     <!-- Contact Section -->
+
     <section id="contact" class="py-5 bg-light">
       <div class="container">
-        <form
-          class="p-4 border rounded-3 bg-light mx-auto"
-          style="max-width: 420px"
+        <div
+          id="success-message"
+          class="alert alert-success d-none"
+          role="alert"
         >
-          <div>
+          Your message has been sent successfully!
+        </div>
+
+        <form
+          id="contact-form"
+          class="p-4 border rounded-3 bg-white mx-auto"
+          style="max-width: 700px"
+        >
+          <div class="mb-4">
             <h5>Get in Touch</h5>
             <p>
               Have a question about our products? We’d love to hear from you.
             </p>
           </div>
 
-          <div class="mb-3">
-            <label for="name" class="form-label">Name</label>
-            <input
-              type="text"
-              class="form-control"
-              id="name"
-              placeholder="Enter your name"
-              required
-            />
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="name" class="form-label">Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email address</label>
+              <input
+                type="email"
+                class="form-control"
+                id="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
           </div>
 
-          <div class="mb-3">
-            <label for="email" class="form-label">Email address</label>
-            <input
-              type="email"
-              class="form-control"
-              id="email"
-              placeholder="you@example.com"
-              required
-            />
-          </div>
-
-          <div class="form-floating mb-3">
+          <div class="form-floating my-3">
             <textarea
               class="form-control"
               id="msg"
